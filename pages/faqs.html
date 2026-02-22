@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Doggy Tales Whistler</title>
+    <link rel="stylesheet" href="../assets/css/style-v2.css">
+    <style>
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-left: 4px solid #d4a574;
+            border-radius: 3px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f9f9f9;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #f0f0f0;
+        }
+
+        .faq-question h3 {
+            color: #333333;
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: #d4a574;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 1.5rem;
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            color: #666666;
+            margin: 0;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo">Doggy Tales Whistler</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="our-dog-walkers.html">Our Dog Walkers</a></li>
+                    <li><a href="dog-training.html">Dog Training</a></li>
+                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdbUqsJ_jdW66ObXFcU-sGlWtykF48vVO309wu25ngtLawaVQ/viewform">Request Booking</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HERO -->
+        <section class="hero" style="min-height: 400px;">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find Answers to Your Dog Care Questions</p>
+        </section>
+
+        <!-- FAQS CONTENT -->
+        <section class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 class="section-title">Common Questions About Our Services</h2>
+
+                <!-- FAQ 1 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>How do I book a service with Doggy Tales Whistler?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Booking is easy! You can fill out our online booking form to request a service, and our team will get back to you within 24 hours. Alternatively, you can visit <a href="https://www.petpocketbook.com/portal/appointments" target="_blank" style="color: #e74c3c;">PetPocketBook</a> to book appointments directly. We recommend booking at least a few days in advance, especially during peak season.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What are your prices?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Small Pack Group Walks:</strong> $47.25 per walk<br>
+                        <strong>Private Adventure Walks:</strong> $60.90 per adventure<br>
+                        <strong>Hotel Pet Sittings:</strong> $28.35 per hour<br>
+                        <strong>Dog Sleepovers:</strong> Custom pricing<br>
+                        <strong>Dog Training:</strong> Variable pricing (visit <a href="https://www.moderndogtraining.ca/" target="_blank" style="color: #e74c3c;">Modern Dog Training</a> for details)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>Is my dog safe on walks?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Safety is our #1 priority. All dogs are transported in well-maintained, climate-controlled 4x4 vehicles with seatbelts and barriers. During walks, our team carries first aid kits, bear spray, air horns, rescue harnesses, and SPOT emergency communication devices. Our staff are trained in conflict resolution and have extensive knowledge of Whistler's trails and potential hazards.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What's included with the Doggy Report Card?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our Doggy Report Cards include detailed information about your dog's behavior, energy level, and highlights from the walk or sitting session. Each card also includes photos and/or videos so you can see what your dog was up to. This helps you stay connected with your pup and gives you insights into how they respond to our activities.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>Are you experienced with [specific breed/behavioral issue]?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Our team has extensive experience with all breeds and behavioral challenges. We specialize in working with anxious dogs, reactive dogs, puppies, senior dogs, and those with behavioral concerns. Every dog receives individualized attention, and we tailor each service to their unique needs. Contact us to discuss your dog's specific situation.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What if my dog has a medical condition?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We welcome dogs with medical conditions! Please let us know about any health issues, medications, or special care requirements when you book. We're trained in canine first aid and can accommodate dogs with various medical needs. Our team will work closely with you to ensure your dog receives appropriate care and monitoring.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>Do you work with puppies?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We love puppies. Our team is experienced in working with puppies and can help with socialization, basic manners, and training. We adjust our activities to match your puppy's age, size, and energy level. Puppies can also participate in our training classes through Modern Dog Training.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What happens if my dog gets injured or sick during a service?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our staff are trained in canine first aid and carry emergency supplies on every walk. If your dog needs medical attention, we'll contact you immediately and take them to the nearest emergency veterinary clinic. We have protocols in place to minimize risk, and we keep detailed notes on each dog to prevent incidents.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 9 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>Can dogs participate if they have aggression issues?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Every situation is different. If your dog has aggression issues, we recommend scheduling a consultation with our trainers to assess the situation and discuss appropriate options. We may recommend private walks or training to address the behavior. Our goal is to keep all dogs safe while helping yours improve.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 10 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What if I need to cancel or reschedule?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We understand that plans change! We ask for at least 24 hours notice for cancellations. Cancellations made with less notice may be subject to a cancellation fee. If you need to reschedule, we'll do our best to find an alternative time that works for you.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 11 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>Do you offer winter dog walking?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Winter in Whistler can be challenging, but we're experienced in keeping dogs safe and comfortable in cold weather. We monitor conditions closely, use booties and coats when needed, and are trained in cold weather safety for dogs. Check out our blog for tips on keeping your dog safe in extreme cold!</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 12 -->
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <h3>What about bears and wildlife?</h3>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Whistler is home to bears and other wildlife. Our team is trained in bear awareness and carries bear spray on every walk. We know the trails well and can avoid areas with recent wildlife activity. We also train dogs on recall and leash manners to prevent encounters. Read our blog for detailed info on bear safety for dogs in Whistler!</p>
+                    </div>
+                </div>
+
+                <!-- Contact CTA -->
+                <div style="background: #ecf0f1; padding: 2rem; border-radius: 8px; text-align: center; margin-top: 3rem;">
+                    <h3 style="color: #2c3e50; margin-bottom: 1rem;">Still Have Questions?</h3>
+                    <p style="color: #7f8c8d; margin-bottom: 1.5rem;">
+                        We're here to help! Feel free to reach out with any other questions about our services.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbUqsJ_jdW66ObXFcU-sGlWtykF48vVO309wu25ngtLawaVQ/viewform" class="btn btn-secondary">CONTACT US</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Doggy Tales Whistler</h4>
+                <p>Whistler's trusted dog walking service since 2020.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/doggytaleswhistler" title="Facebook">f</a>
+                    <a href="https://www.instagram.com/doggytaleswhistler/" title="Instagram">📷</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#small-pack">Small Pack Walks</a></li>
+                    <li><a href="services.html#private-adventure">Private Adventures</a></li>
+                    <li><a href="services.html#pet-sitting">Pet Sitting</a></li>
+                    <li><a href="services.html#sleepovers">Dog Sleepovers</a></li>
+                    <li><a href="dog-training.html">Dog Training</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="../blog/index.html">Blog</a></li>
+                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdbUqsJ_jdW66ObXFcU-sGlWtykF48vVO309wu25ngtLawaVQ/viewform">Book Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Certifications</h4>
+                <p style="font-size: 0.9rem;">
+                    ✓ Fear Free Certified<br>
+                    ✓ Dogsafe Certified<br>
+                    ✓ Canine First Aid Certified<br>
+                    ✓ BC SPCA Animal Kind Accredited<br>
+                    ✓ Karen Pryor Academy<br>
+                    ✓ Shock-Free Coalition
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Doggy Tales Whistler. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        function toggleFaq(element) {
+            element.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
